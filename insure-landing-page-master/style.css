@@ -1,0 +1,180 @@
+*{
+    padding: 0;  
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* nav section starts here */
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.nav1{
+    display: flex;
+}
+
+.nav1 ul li{
+    display: inline;
+    list-style: none;
+}
+
+.nav1 .first{
+    text-decoration: none;
+    margin-left: 15px;
+    color: gray;
+}
+
+.nav1 .first:hover{
+    color: blueviolet;
+}
+
+.nav1 button{
+    margin-left: 40px;
+    background-color: rgb(53, 10, 53);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.nav1 .btn{
+    color: white;
+    text-decoration: none;
+}
+/* nav section ends here */
+
+.main1{
+ display: flex;
+}
+
+.purple{
+    padding: 10%;
+    background-color: rgb(21, 21, 56);
+}
+
+.purple h1{
+   width: 18%;
+   color: white;
+   margin-bottom: 15px;
+}
+
+.purple p{
+   width: 45%;
+   color: white;
+}
+
+.purple button{
+   padding: 10px;
+   background-color: white;
+   border-radius: 5px;
+   margin-top: 25px;
+}
+
+.purple .btn2{
+    color:  rgb(75, 44, 75);
+    text-decoration: none;
+}
+
+header{
+    padding: 10%;
+}
+
+.main2{
+    display: flex;
+    margin-top: 20px;
+}
+
+.main2 img{
+    width: 50px;
+    height: 50px;
+}
+
+.main2 p{
+    width: 50%;
+    margin-top: 5px;
+    color: gray;
+}
+
+.mane{
+    display: flex;
+    justify-content: space-around;
+    padding: 3%;
+    background-color:  rgb(21, 21, 56);
+    margin-top: 5%;
+}
+
+.mane h1{
+    width: 19%;
+    color: white;
+}
+
+.mane button{
+    background-color: white;
+    border-radius: 5px;
+}
+
+.mane a{
+   text-decoration: none;
+   color: blueviolet;
+}
+
+.nav-below{
+    padding: 100px;
+    background-color: whitesmoke;
+}
+
+.top-nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+.bank{
+    display: flex;
+    justify-content: space-around;
+}
+
+.bank ol li{
+    list-style: none;
+}
+
+.bank a{
+    text-decoration: none;
+    color: black;
+}
+
+.bank a:hover{
+    color: blueviolet;
+}
+
+.bank div{
+    margin-top: 10px;
+}
+
+@media only screen and (max-width:850px) {
+    .navbar{
+        display: none;
+    }
+
+    .main1{
+        display: block;
+        margin-top: 30px;
+    }
+
+    .main2{
+        display: block;
+    }
+
+    .mane{
+        display: block;
+    }
+
+    .mane h1{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .bank{
+        display: block;
+        justify-content: center;
+    }
